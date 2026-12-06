@@ -32,7 +32,7 @@ from telegram.request import HTTPXRequest
 #               CONFIGURATION
 # ==========================================
 BOT_TOKEN = "9270268795:AAEFWE7kmgzpgqTI6Gn-EzqzeraEQ1sJNSk"
-SECOND_CHANNEL_ID = -1005793294021  # সেকেন্ড চ্যানেলের Chat ID
+SECOND_CHANNEL_ID = -1005675195431  # সেকেন্ড চ্যানেলের Chat ID
 ALLOWED_USER_ID = 8325962934  # আপনার Telegram User ID
 
 # সেকেন্ড চ্যানেলের পাবলিক ইউজারনেম থাকলে দিন (যেমন "my_second_channel"), প্রাইভেট হলে None রাখুন
